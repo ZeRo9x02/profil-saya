@@ -12,3 +12,10 @@ body {
   background: white;
   border-radius: 12px;
 }
+body.gelap {
+  background: #121212;
+}
+body.gelap .kartu {
+  background: #1e1e1e;
+  color: #eee;
+}
